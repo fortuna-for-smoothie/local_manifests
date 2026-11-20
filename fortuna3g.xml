@@ -61,5 +61,5 @@
   <project path="external/droidmedia" name="sailfishos/droidmedia" remote="github" revision="81db5a7b2a50083f70f1249d99b9c1a735ff4114" />
 
   <remove-project path="hybris/mw/pulseaudio-modules-droid" />
-  <project path="hybris/mw/pulseaudio-modules-droid" name="mer-hybris/pulseaudio-modules-droid" remote="github" revision="65edd31f62f22e2eec1f765608ca9c6ae5c4af7b" />
+  <project path="hybris/mw/pulseaudio-modules-droid" name="fortuna-for-smoothie/pulseaudio-modules-droid" remote="github" revision="sfos-5.1.0.11" />
 </manifest>
