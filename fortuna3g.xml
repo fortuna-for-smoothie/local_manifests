@@ -54,4 +54,12 @@
   <project path="rpm/" name="fortuna-for-smoothie/droid-hal-fortuna3g" revision="master" />
   <project path="hybris/droid-configs" name="fortuna-for-smoothie/droid-config-fortuna3g" revision="master" />
   <project path="hybris/droid-hal-version-fortuna3g" name="fortuna-for-smoothie/droid-hal-version-fortuna3g" revision="master" />
+
+  <!-- Pin recommended revisions for Sailfish OS 5.1.0.11 -->
+
+  <remove-project path="external/droidmedia" />
+  <project path="external/droidmedia" name="sailfishos/droidmedia" remote="github" revision="81db5a7b2a50083f70f1249d99b9c1a735ff4114" />
+
+  <remove-project path="hybris/mw/pulseaudio-modules-droid" />
+  <project path="hybris/mw/pulseaudio-modules-droid" name="mer-hybris/pulseaudio-modules-droid" remote="github" revision="65edd31f62f22e2eec1f765608ca9c6ae5c4af7b" />
 </manifest>
