@@ -26,6 +26,8 @@ cd $ANDROID_ROOT
 rpm/dhd/helpers/build_packages.sh --droid-hal
 rpm/dhd/helpers/build_packages.sh --configs
 rpm/dhd/helpers/build_packages.sh --mw
+rpm/dhd/helpers/build_packages.sh --mw=https://github.com/mer-hybris/geoclue-providers-hybris/ -s rpm/geoclue-providers-hybris.spec
+rpm/dhd/helpers/build_packages.sh --mw=https://github.com/sailfishos/sensorfw -s rpm/sensorfw-qt5-hybris.spec
 rpm/dhd/helpers/build_packages.sh --gg
 rpm/dhd/helpers/build_packages.sh --version
 ```
